@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ko">
+<head>
+{{HEAD}}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"{{TITLE}}","url":"{{CANONICAL}}","description":"{{DESC}}","inLanguage":"ko-KR"}
+</script>
+</head>
+<body data-menu="gunghap">
+{{HEADER}}
+<main class="wrap">
+  <section class="hero" style="padding-bottom:0">
+    <svg class="pg bob" viewBox="0 0 120 120" role="img" aria-label="부채를 든 펭귄"><use href="#peng-fan"/></svg>
+    <h1>궁합 보기</h1>
+    <p>두 사람의 태어난 날로 연애·결혼·성격 궁합을 함께 볼게.<br>좋은 점은 키우고, 부딪히는 점은 미리 알고 맞춰 가자!</p>
+  </section>
+
+  <form id="form" novalidate>
+    <div class="ghs">
+      <section class="who"><h2>🐧 나</h2><div id="fa"></div></section>
+      <section class="who"><h2>💙 상대</h2><div id="fb"></div></section>
+    </div>
+    <label class="check"><input type="checkbox" id="remember" checked> 내 정보는 이 기기에 저장하기 (상대 정보는 저장하지 않아요)</label>
+    <p class="muted mt0">상대의 생년월일은 계산에만 쓰고 어디에도 저장하지 않아요. 상대의 동의를 받고 입력해 주세요.</p>
+    <button class="btn block" type="submit"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#peng-happy"/></svg>궁합 보기</button>
+  </form>
+
+  <div id="result" aria-live="polite"></div>
+</main>
+{{FOOTER}}
+<script src="/js/texts.js?v={{V}}"></script>
+<script src="/js/texts2.js?v={{V}}"></script>
+<script src="/js/result.js?v={{V}}"></script>
+<script src="/js/gunghap.js?v={{V}}"></script>
+</body>
+</html>

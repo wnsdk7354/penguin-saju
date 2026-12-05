@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<head>
+{{HEAD}}
+<meta name="robots" content="noindex, nofollow">
+</head>
+<body>
+{{HEADER}}
+<main class="wrap doc">
+  <h1>운영 통계</h1>
+  <form id="login" class="box">
+    <label for="tok"><b>운영자 비밀번호</b> (서버의 ADMIN_TOKEN 값)</label>
+    <input class="in" id="tok" type="password" autocomplete="current-password" style="margin:8px 0">
+    <select class="in" id="days" style="margin-bottom:8px"><option value="7">최근 7일</option><option value="30" selected>최근 30일</option><option value="90">최근 90일</option></select>
+    <button class="btn block" type="submit">통계 보기</button>
+    <p class="err" id="err"></p>
+  </form>
+  <div id="out"></div>
+</main>
+{{FOOTER}}
+<script src="/js/admin.js?v={{V}}"></script>
+</body>
+</html>

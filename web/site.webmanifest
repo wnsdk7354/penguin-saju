@@ -1,0 +1,9 @@
+{
+  "name": "펭귄 사주",
+  "short_name": "펭귄 사주",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fffaf0",
+  "theme_color": "#fffaf0",
+  "icons": [{ "src": "/img/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+{{HEAD}}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"{{TITLE}}","url":"{{CANONICAL}}","description":"{{DESC}}","inLanguage":"ko-KR","isPartOf":{"@type":"WebSite","name":"{{SITE_NAME}}","url":"{{SITE_URL}}/"}}
+</script>
+</head>
+<body data-menu="{{MENU}}">
+{{HEADER}}
+<main class="wrap">
+  <section class="hero" style="padding-bottom:0">
+    <svg class="pg bob" viewBox="0 0 120 120" role="img" aria-label="부채를 든 펭귄"><use href="#peng-fan"/></svg>
+    <h1>{{H_TITLE}}</h1>
+    <p>{{DESC}}</p>
+  </section>
+
+  <section class="box" id="formBox" hidden>
+    <h2><span class="ic" aria-hidden="true">✏️</span>태어난 날을 알려 줘</h2>
+    <div class="talk tip"><svg class="pg sm" viewBox="0 0 120 120" aria-hidden="true"><use href="#peng"/></svg><div class="say">태어난 시간을 알면 여덟 글자를 모두 볼 수 있어. 모르면 "시간 모름"을 눌러도 괜찮아!</div></div>
+    <form id="form" novalidate>
+      <div id="fields"></div>
+      <label class="check"><input type="checkbox" id="remember" checked> 다음에 바로 보도록 이 기기에 저장하기</label>
+      <p class="muted mt0">입력한 정보는 서버에 저장하지 않아요. 계산에만 쓰고, 저장은 이 기기에만 해요.</p>
+      <button class="btn block" type="submit" id="go"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#peng-happy"/></svg>펭이에게 사주 보여 주기</button>
+    </form>
+  </section>
+
+  <div id="savedBar"></div>
+  <div id="result" aria-live="polite"></div>
+</main>
+{{FOOTER}}
+<script src="/js/texts.js?v={{V}}"></script>
+<script src="/js/texts2.js?v={{V}}"></script>
+<script src="/js/result.js?v={{V}}"></script>
+<script src="/js/fortune.js?v={{V}}"></script>
+</body>
+</html>
