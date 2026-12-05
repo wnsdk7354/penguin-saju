@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko">
+<head>
+{{HEAD}}
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebPage","name":"{{TITLE}}","url":"{{CANONICAL}}","description":"{{DESC}}","inLanguage":"ko-KR"}
+</script>
+</head>
+<body data-menu="type">
+{{HEADER}}
+<main class="wrap">
+  <section class="hero" style="padding-bottom:0">
+    <svg class="pg bob" viewBox="0 0 120 120" role="img" aria-label="웃는 펭귄"><use href="#peng-happy"/></svg>
+    <h1>나는 어떤 동물? 🦒🐰🦊</h1>
+    <p>생일만 넣으면 사주로 보는 <b>나의 동물·꽃 유형</b>과<br><b>나랑 찰떡인 친구 유형</b>을 알려 줄게!</p>
+  </section>
+
+  <div id="invite"></div>
+
+  <form id="form" novalidate>
+    <div id="f"></div>
+    <label class="check"><input type="checkbox" id="remember" checked> 내 정보는 이 기기에 저장하기</label>
+    <button class="btn block" type="submit" style="margin-top:12px"><svg viewBox="0 0 120 120" aria-hidden="true"><use href="#peng-happy"/></svg>내 동물 유형 보기</button>
+  </form>
+
+  <div id="result" aria-live="polite"></div>
+
+  <div class="ad" data-slot="result"></div>
+
+  <section class="box sky">
+    <h2><span class="ic" aria-hidden="true">🐾</span>10가지 사주 동물 유형</h2>
+    <p class="muted mt0">태어난 날의 천간(일간)으로 정해져요. 눌러서 자세히 볼 수 있어요.</p>
+    <div id="gallery" class="tgal"></div>
+  </section>
+
+  <section class="box">
+    <h2><span class="ic" aria-hidden="true">🔍</span>어떻게 정해지나요?</h2>
+    <ul>
+      <li><b>동물</b>은 태어난 날의 천간(일간)으로 정해요. 사주에서 '나 자신'을 뜻하는 글자예요.</li>
+      <li><b>꽃·나무</b>는 태어난 달의 지지(월지)로 정해요. 절기를 기준으로 한 태어난 계절의 분위기예요.</li>
+      <li><b>친구 궁합</b>은 두 사람의 일간이 서로 끌어당기는지(천간합), 키워 주는지(상생), 다잡아 주는지(상극)로 봐요.</li>
+    </ul>
+    <p class="muted">동물·꽃 유형은 사주 글자를 쉽게 떠올리도록 만든 재미 콘텐츠예요. 사람의 성격과 관계를 정하는 기준이 아니니 가볍게 즐겨 주세요.</p>
+  </section>
+</main>
+{{FOOTER}}
+<script src="/js/types.js?v={{V}}"></script>
+<script src="/js/type.js?v={{V}}"></script>
+</body>
+</html>
