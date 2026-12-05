@@ -5,12 +5,8 @@ services:
     runtime: docker
     dockerfilePath: ./Dockerfile
     region: singapore          # 한국에서 가장 가까운 지역
-    plan: starter              # 영구 디스크는 유료 플랜에서만 붙는다 (월 약 $7 + 디스크 1GB 약 $0.25)
+    plan: free
     healthCheckPath: /
-    disk:
-      name: data
-      mountPath: /data         # SQLite(AI 풀이 저장본·방문 통계)가 여기에 남는다
-      sizeGB: 1
     envVars:
       - key: SITE_URL          # 처음엔 https://penguin-saju-xxxx.onrender.com, 도메인을 붙이면 그 주소로 바꾼다
         sync: false
