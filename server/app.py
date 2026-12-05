@@ -43,7 +43,6 @@ MENUS = {
 PAGES = {
     '/': ('index.html', None, '무료 AI 사주 · 오늘의 운세', '귀여운 펭귄이 사주팔자를 계산하고 AI로 쉽게 풀어 주는 무료 사주 사이트. 오늘의 운세, 평생 사주, 재물운, 연애운, 궁합까지.'),
     '/gunghap': ('gunghap.html', 'gunghap', '궁합 보기', '두 사람의 생년월일시로 연애 궁합, 결혼 궁합, 성격 궁합을 계산하고 펭귄이 AI로 풀어 주는 무료 궁합.'),
-    '/type': ('type.html', 'type', '나는 어떤 동물? 사주 동물 유형 테스트', '생일만 넣으면 사주로 보는 나의 동물·꽃 유형과 나랑 찰떡인 친구 유형. 친구에게 링크를 보내 궁합도 확인해 보세요.'),
     '/about': ('about.html', None, '펭귄 사주 소개', '펭귄 사주가 사주를 계산하고 해석하는 방법을 소개합니다.'),
     '/privacy': ('privacy.html', None, '개인정보처리방침', '펭귄 사주의 개인정보처리방침입니다.'),
     '/terms': ('terms.html', None, '이용약관', '펭귄 사주의 이용약관입니다.'),
@@ -147,7 +146,7 @@ def _site_config_js():
 
 def _sitemap():
     today = dt.date.today().isoformat()
-    urls = ['/', '/type', '/gunghap'] + [f'/fortune/{k}' for k in MENUS] + ['/about', '/privacy', '/terms']
+    urls = ['/', '/gunghap'] + [f'/fortune/{k}' for k in MENUS] + ['/about', '/privacy', '/terms']
     body = ''.join(f'<url><loc>{config.SITE_URL}{u}</loc><lastmod>{today}</lastmod>'
                    f"<changefreq>{'daily' if u in ('/', '/fortune/today') else 'weekly'}</changefreq></url>" for u in urls)
     return f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{body}</urlset>'.encode()
