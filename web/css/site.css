@@ -19,17 +19,10 @@ button, input, select { font: inherit; color: inherit; }
 /* 머리 · 꼬리 */
 .top { position: sticky; top: 0; z-index: 20; background: rgba(255, 250, 240, .92); backdrop-filter: blur(8px); border-bottom: 1.5px solid var(--line); }
 .top .wrap { display: flex; align-items: center; gap: 10px; height: 58px; }
-.logo { display: flex; align-items: center; gap: 6px; text-decoration: none; color: var(--ink); font-weight: 800; font-size: 19px; white-space: nowrap; flex: none; }
+.logo { display: flex; align-items: center; gap: 6px; text-decoration: none; color: var(--ink); font-weight: 800; font-size: 19px; }
 .logo svg { width: 38px; height: 38px; }
 .top nav { margin-left: auto; display: flex; gap: 4px; }
-.top nav a { text-decoration: none; color: var(--ink); font-size: 14px; font-weight: 700; padding: 7px 12px; border-radius: 999px; white-space: nowrap; }
-@media (max-width: 420px) {
-  .top .wrap { gap: 4px; }
-  .logo { font-size: 17px; }
-  .logo svg { width: 32px; height: 32px; }
-  .top nav { gap: 0; }
-  .top nav a { font-size: 13px; padding: 6px 7px; }
-}
+.top nav a { text-decoration: none; color: var(--ink); font-size: 14px; font-weight: 700; padding: 7px 12px; border-radius: 999px; }
 .top nav a:hover, .top nav a[aria-current] { background: var(--sky); }
 .foot { margin-top: 48px; padding: 28px 0 40px; background: var(--ivory2); border-top: 1.5px solid var(--line); font-size: 13px; color: var(--ink2); }
 .foot nav { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 10px; }
@@ -220,25 +213,4 @@ details.faq p { margin: 8px 0 2px; color: var(--ink2); }
   .cards a { padding: 18px 8px 16px; font-size: 16px; }
   .cards a small { font-size: 12.5px; }
 }
-/* 사주 동물 유형 */
-.tres { text-align: center; background: linear-gradient(180deg, var(--yellow), #fff 70%); }
-.tres-e { font-size: 64px; line-height: 1.1; letter-spacing: 4px; }
-.tres h2 { justify-content: center; font-size: 30px; margin: 2px 0 4px; color: var(--blue3); }
-.vs { font-size: 20px; font-weight: 800; margin: 4px 0; }
-.vs small { font-size: 12px; color: var(--ink2); font-weight: 700; }
-.vs span { margin: 0 6px; color: var(--red); }
-.mm { list-style: none; padding: 0; margin: 8px 0; display: grid; gap: 8px; }
-.mm li { display: grid; grid-template-columns: 44px auto 1fr; align-items: center; gap: 2px 8px; background: #fff; border-radius: 14px; padding: 8px 12px; margin: 0; }
-.mm .mm-e { grid-row: span 2; font-size: 32px; text-align: center; }
-.mm small { grid-column: 2 / -1; color: var(--ink2); font-size: 12.5px; }
-.mm .tag { justify-self: start; font-size: 12px; font-weight: 800; border-radius: 999px; padding: 1px 9px; background: var(--pink); }
-.tgal { display: grid; grid-template-columns: repeat(2, 1fr); gap: 8px; }
-.tcard { background: #fff; border-radius: 14px; padding: 8px 12px; }
-.tcard[open] { grid-column: 1 / -1; }
-.tcard summary { cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 0; list-style: none; white-space: nowrap; }
-.tcard summary::-webkit-details-marker { display: none; }
-.tcard .tc-e { font-size: 30px; line-height: 1.2; }
-.tcard small { color: var(--ink2); font-size: 12px; }
-.tcard p { font-size: 14px; }
-@media (min-width: 640px) { .tgal { grid-template-columns: repeat(5, 1fr); } }
 @media print { .top, .foot, .ad, .btn, #aiBox { display: none !important; } }
